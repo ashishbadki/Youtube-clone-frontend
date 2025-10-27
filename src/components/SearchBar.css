@@ -1,0 +1,63 @@
+/* Container */
+.searchbar-container {
+  width: 50%;
+  min-width: 250px;
+    margin: 0 auto;
+}
+
+/* Wrapper */
+.searchbar-wrapper {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 400px;
+  border: 1px solid #9ca3af; /* Tailwind gray-500 */
+  border-radius: 9999px; /* full-rounded like YouTube */
+  padding: 4px 8px;
+  background-color: #1f2937; /* Tailwind slate-950 */
+  transition: box-shadow 0.2s ease;
+}
+
+.searchbar-wrapper:focus-within {
+  box-shadow: 0 0 0 2px #2563eb; /* subtle blue focus outline */
+}
+
+/* Input */
+.searchbar-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background-color: transparent;
+  color: white;
+  padding: 6px 8px;
+  font-size: 14px;
+}
+
+/* Placeholder */
+.searchbar-input::placeholder {
+  color: #9ca3af; /* gray-400 */
+}
+
+/* Button */
+.searchbar-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: transparent;
+  border: none;
+  padding: 6px 10px;
+  cursor: pointer;
+  border-radius: 9999px;
+  transition: background-color 0.2s ease;
+}
+
+.searchbar-button:hover {
+  background-color: #374151; /* Tailwind slate-700 hover */
+}
+
+/* SVG Icon */
+.searchbar-button svg {
+  width: 20px;
+  height: 20px;
+  stroke: #9ca3af; /* gray-400 */
+}

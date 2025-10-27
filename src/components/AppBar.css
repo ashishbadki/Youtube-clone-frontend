@@ -1,0 +1,62 @@
+/* Main AppBar container */
+.app-bar {
+  display: flex;
+  align-items: center;
+  padding: 8px 16px;
+  background-color: #fff;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  height: 56px;
+  position: relative;
+}
+
+/* Logo */
+.logo-container {
+  flex: 0 0 auto; /* don't grow or shrink */
+}
+
+.logo-container .youtube-logo {
+  height: 36px;
+  cursor: pointer;
+}
+
+/* SearchBar container - centered */
+.search-container {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 50%;
+  max-width: 600px;
+}
+
+/* Logout button - pinned right */
+.logout-container {
+  margin-left: auto;
+  font-weight: 500;
+  color: #111;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.logout-container:hover {
+  color: #ff0000;
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 1024px) {
+  .search-container {
+    max-width: 400px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .search-container {
+    max-width: 250px;
+  }
+
+  .logout-container {
+    display: none;
+  }
+}
